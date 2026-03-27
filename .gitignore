@@ -1,0 +1,2 @@
+static/audio/ffmpeg.exe
+echo static/audio/ffmpeg.exe >> .gitignore
